@@ -1,0 +1,12 @@
+[
+  {
+    "email": "directeur@gmail.com",
+    "motDePass": "admin123",
+    "role": "Directeur Pénitentiaire"
+  },
+  {
+    "email": "chef@email.com",
+    "motDePass": "chef1234",
+    "role": "chef"
+  }
+]

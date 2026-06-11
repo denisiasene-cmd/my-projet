@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="projet.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Système Pénitentiaire</title>
+</head>
+<body>
+
+
+  <div id="bloc-connexion" class="conteneur ">
+     <div style="text-align: center; margin-bottom: 15px;">
+          <img src="logo.png" alt="Logo" style="width: 120px; height: auto;">
+      </div>
+      <h2>Connexion</h2>
+      <h3>Système de gestion pénitentiaire</h3>
+      
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="votre@gmail.com">
+      
+      <label for="password">Mot de passe</label>
+      <input type="password" id="password" placeholder="........">
+      
+      <button type="button" id="bouton-connexion">Se connecter</button>
+      
+      <h4>Pas encore de compte ? <span id="vers-inscription" class="lien" style="cursor: pointer;">S'inscrire</span></h4>
+  </div>
+
+  <div id="bloc-inscription" class="conteneur cache">
+     <div style="text-align: center; margin-bottom: 15px;">
+          <img src="logo.png" alt="Logo" style="width: 120px; height: auto;">
+      </div>
+      <h2>Inscription</h2>
+      <h3>Créer un compte de gestion</h3>
+      
+      <label for="nom">Nom complet</label>
+      <input type="text" id="nom" placeholder="mon nom">
+
+      <label for="email-inscription">Email</label>
+      <input type="email" id="email-inscription" placeholder="votre@gmail.com">
+      
+      <label for="password-inscription">Mot de passe</label>
+      <input type="password" id="password-inscription" placeholder="Lettres et chiffres uniquement">
+      
+      <button type="button" id="bouton-inscrire">Créer mon compte</button>
+      
+      <h4>Déjà un compte ? <span id="vers-connexion" class="lien">Se connecter</span></h4>
+  </div> 
+   
+
+  
+  <div id="bloc-dashboard" class="dashboard " style="display: flex;justify-content: center;flex: 2; ">
+      
+      <div class="sidebar" >
+          <div class="sidebar-icone" style="display: flex;justify-content: center;flex: 2;flex-direction: column;height: 100vh;color: rgb(2, 2, 43); ">
+              <div class="icone" style="background-color: rgb(4, 4, 99);"><i class="fa-solid fa-house"></i> Tableau de bord</div>
+              <div class="icone"><i class="fa-solid fa-users"></i> Prisonniers</div>
+              <div class="icone"> <i class="fa-solid fa-border-all"></i>Cellules</div>
+              <div class="icone"><i class="fa-solid fa-user-tie"></i> Personnel</div>
+              <div class="icone"><i class="fa-solid fa-id-card"></i> Visites</div>
+              <div class="icone"><i class="fa-solid fa-chart-simple"></i> Rapports</div>
+              <div class="icone"><i class="fa-solid fa-right-left"></i> Transfert</div>
+              <div class="icone"> <i class="fa-solid fa-handcuffs"></i>Délit</div>
+              <div class="icone"> <i class="fa-solid fa-gear"></i>Paramètres</div>
+          </div>
+        
+          <div id="bouton-deconnexion" class="btn-deconnexion"><i class="fa-solid fa-arrow-right-from-bracket"></i>Déconnexion</div>
+        </div>
+          <main class="main">
+          <header class="haut" style="display: flex; align-items: center; gap: 20px;">
+              
+             
+              <img src="logo.png" alt="Logo" style="width: 100px; height: auto; object-fit: contain;">
+              
+              <div>
+                  <h2 >GESTION DES PRISONNIERS</h2>
+                  <p >Système de gestion pénitentiaire</p>
+              </div>
+          </header>
+
+
+          <h1 class="title">Tableau de bord</h1>
+
+          <div class="cadre">
+              <div class="part-cadre"><i class="fa-solid fa-users"></i><h3>256</h3><p>Total Prisonniers</p></div>
+              <div class="part-cadre"><i class="fa-solid fa-border-all"></i><h3>198</h3><p>Cellules Occupées</p></div>
+              <div class="part-cadre"><i class="fa-solid fa-handcuffs"></i><h3>8</h3><p>Délits du mois</p></div>
+              <div class="part-cadre"><i class="fa-solid fa-user-check"></i><h3>43</h3><p>Prisonniers libérés</p></div>
+          </div>
+
+          <h2 class="title">Modules du système</h2>
+          
+          <div class="dashboard-milieu">
+              
+              <div class="modules-cadre">       
+                  <div class="module-cadre"> <i class="fa-solid fa-users"></i>Prisonniers détenus</div>
+                  <div class="module-cadre"> <i class="fa-solid fa-border-all"></i>Nbr cellules occupées</div>
+                  <div class="module-cadre"><i class="fa-solid fa-user-shield"></i> Personnel pénitentiaires</div>
+                  <div class="module-cadre"> <i class="fa-solid fa-user-group"></i>Visites du jours</div>
+                  <div class="module-cadre"> <i class="fa-solid fa-right-left"></i>Prisonniers transférés</div>
+                  <div class="module-cadre"><i class="fa-solid fa-circle"></i>  Suivi des crimes</div>
+                  <div class="module-cadre"> <i class="fa-solid fa-chart-simple"></i>Rapports</div>
+                  <div class="module-cadre"> <i class="fa-solid fa-gear"></i>Paramètres</div>
+              </div>
+
+              <div class="activites">
+                  <div class="actives">
+                      <h3>Activités récentes</h3>
+                      <ul>
+                          <li><i class="fas fa-user-plus"></i> Nouveau prisonniers admis</li>
+                         <li><i class="fas fa-exchange-alt"></i> Transfert effectués</li>
+                          <li><i class="fas fa-dove"></i> Libération conditionnelle</li>
+                          <li><i class="fas fa-exclamation-triangle"></i> Crime spécialisé</li>
+                          <li><i class="fas fa-calendar-alt"></i> Visite programmées</li>
+                      </ul>
+                  </div>
+
+                  <div class="occupation">
+                      <h3>Taux d'occupation</h3>
+                      <div class="chifrre">98%</div>
+                      <p>198/298 cellules occupées</p>
+                      <div class="barre-progression"><div class="barre-interne"></div></div>
+                      
+                      <div class="visites">
+                          <p>Visites cette semaine <span>142</span></p>
+                          <p>Personnelles de services <span>85</span></p>
+                      </div>
+                  </div>
+              </div>
+
+          </div>
+      </main>
+  </div>
+
+<script src="projet.js"></script>
+</body>
+</html> 
+
+
+
+
+
+
+
+
+
+
+
+
+
